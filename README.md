@@ -2,7 +2,7 @@
 
 **Como o ChatGPT trabalha com matemática, Python e análise de dados**
 
-Ebook interativo para professores de línguas, desenvolvido no âmbito da formação *Como utilizar o ChatGPT no ensino das línguas* — T15, sessão 7 (5 de dezembro de 2026).
+Ebook interativo para professores de línguas no dia 5 de dezembro de 2026.
 
 ## O recurso
 
@@ -12,9 +12,9 @@ Inclui dez capítulos, um simulador de classificações ponderadas, um laborató
 
 ## Utilização
 
-Abra `index.html` num navegador moderno ou publique-o através do GitHub Pages (Settings → Pages → Deploy from a branch → main → / (root)). Não necessita de instalação, servidor de aplicação, chave API ou bibliotecas externas. Os simuladores executam JavaScript no navegador, não Python nem chamadas à IA. O progresso é guardado localmente, quando permitido pelo navegador; não é sincronizado entre dispositivos. A cópia automática depende das permissões do navegador (a publicação HTTPS favorece a sua utilização).
+Abre no navegador / browser. Não necessita de instalação, servidor de aplicação, chave API ou bibliotecas externas. Os simuladores executam JavaScript no navegador, não em Python ou com recurso à IA. O progresso é guardado localmente, quando permitido pelo navegador; não é sincronizado entre dispositivos. A cópia automática depende das permissões do navegador (a publicação via HTTPS favorece a sua utilização).
 
-Os exemplos usam dados fictícios. Não introduza dados pessoais de alunos. A validação dos cálculos e a interpretação pedagógica permanecem sob responsabilidade do professor.
+Os exemplos usam dados fictícios. **Não introduza dados pessoais** de alunos. **A validação dos cálculos e a interpretação pedagógica permanecem sob responsabilidade do professor.**
 
 ## Autoria e licença
 
